@@ -260,6 +260,7 @@ Explore the most useful tools, platforms, utilities, and guides — <b>beautiful
 | Telegraf | Plugin-driven server agent for collecting metrics | https://github.com/influxdata/telegraf | 2025-07-17 |
 | Thanos | Highly available Prometheus setup with long-term storage | https://github.com/thanos-io/thanos | 2025-07-17 |
 | Kiali | Observability console for Istio service mesh | https://github.com/kiali/kiali | 2025-07-17 |
+| whatbroke.today | AI-powered outage aggregator tracking 100+ cloud services with Telegram alerts | https://whatbroke.today | 2026-01-26 |
 
 ## CI/CD Pipelines & Workflow Tools
 
