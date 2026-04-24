@@ -379,6 +379,7 @@ Explore the most useful tools, platforms, utilities, and guides — <b>beautiful
 | Triton | Open source container native hypervisor | https://github.com/joyent/triton | 2025-07-17 |
 | Containerd | Industry-standard container runtime | https://github.com/containerd/containerd | 2025-07-17 |
 | CRI-O | Lightweight container runtime for Kubernetes | https://github.com/cri-o/cri-o | 2025-07-17 |
+| KubeStellar Console | AI-powered multi-cluster Kubernetes dashboard with real-time observability, AI-guided operations, and 20+ CNCF integrations. CNCF Sandbox project. | https://console.kubestellar.io | 2026-04-24 |
 
 ## Cloud Provider-Specific Resources
 
