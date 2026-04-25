@@ -48,6 +48,7 @@ Explore the most useful tools, platforms, utilities, and guides — <b>beautiful
 | kail | Kubernetes log viewer | https://github.com/boz/kail | 2025-07-22 |
 | Hey | HTTP load testing tool with real-time metrics | https://github.com/rakyll/hey | 2025-07-22 |
 | Kube-score | Kubernetes manifest static code analysis | https://github.com/zegl/kube-score | 2025-07-22 |
+| KubeStellar Console | Multi-cluster Kubernetes dashboard with AI-powered operations and real-time observability | https://github.com/kubestellar/console | 2026-04-25 |
 
 
 ## Starter Projects & Boilerplates
