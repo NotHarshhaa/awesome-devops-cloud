@@ -48,6 +48,7 @@ Explore the most useful tools, platforms, utilities, and guides — <b>beautiful
 | kail | Kubernetes log viewer | https://github.com/boz/kail | 2025-07-22 |
 | Hey | HTTP load testing tool with real-time metrics | https://github.com/rakyll/hey | 2025-07-22 |
 | Kube-score | Kubernetes manifest static code analysis | https://github.com/zegl/kube-score | 2025-07-22 |
+| Infracost CLI | Command line tool for estimating cloud infrastructure costs from Terraform code before applying changes | https://www.infracost.io/ | 2026-05-29 |
 
 
 ## Starter Projects & Boilerplates
