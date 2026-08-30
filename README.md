@@ -47,6 +47,7 @@ Explore the most useful tools, platforms, utilities, and guides — <b>beautiful
 | DevOps Pass AI | Simplified DevOps command-line assistant | https://github.com/devopspass/devopspass | 2025-07-22 |
 | kail | Kubernetes log viewer | https://github.com/boz/kail | 2025-07-22 |
 | Hey | HTTP load testing tool with real-time metrics | https://github.com/rakyll/hey | 2025-07-22 |
+| Agent QA | CLI and MCP tool for natural-language web and mobile tests with replayable execution evidence | https://github.com/vostride/agent-qa | 2026-08-30 |
 | Kube-score | Kubernetes manifest static code analysis | https://github.com/zegl/kube-score | 2025-07-22 |
 
 
