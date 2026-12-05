@@ -201,6 +201,7 @@ Explore the most useful tools, platforms, utilities, and guides — <b>beautiful
 | Portus | Self-hosted authorization service and frontend for Docker registry | https://github.com/SUSE/Portus | 2025-07-17 |
 | Cockpit | Web-based server management interface | https://github.com/cockpit-project/cockpit | 2025-07-17 |
 | Fabio | Self-hosted load balancing router for zero-conf service discovery | https://github.com/fabiolb/fabio | 2025-07-17 |
+| SiteWatcher | Self-hosted website uptime and response-time history, with TLS and domain expiry checks | https://github.com/NikKurkov/sitewatcher | 2026-12-05 |
 
 
 ## DevSecOps & Security Tools
