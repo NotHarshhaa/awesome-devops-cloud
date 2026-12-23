@@ -201,6 +201,8 @@ Explore the most useful tools, platforms, utilities, and guides — <b>beautiful
 | Portus | Self-hosted authorization service and frontend for Docker registry | https://github.com/SUSE/Portus | 2025-07-17 |
 | Cockpit | Web-based server management interface | https://github.com/cockpit-project/cockpit | 2025-07-17 |
 | Fabio | Self-hosted load balancing router for zero-conf service discovery | https://github.com/fabiolb/fabio | 2025-07-17 |
+| trstctl | Certificate issuance, renewal and deployment with an existing CA | https://github.com/ctlplne/trstctl | 2026-12-23 |
+| probectl | Multi-site network checks, route monitoring and flow analytics | https://github.com/ctlplne/probectl | 2026-12-23 |
 
 
 ## DevSecOps & Security Tools
